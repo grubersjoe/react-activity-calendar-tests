@@ -10,6 +10,7 @@ echo "Fetching react-activity-calendar:$branch"
 (
   git submodule update -q --init && \
   cd ../react-activity-calendar && \
+  git fetch -q && \
   git checkout -q "$branch" && \
   git pull -q
 )|| abort "fetching failed"

@@ -5,7 +5,7 @@
   "scripts": {
     "astro": "astro",
     "build": "astro check && astro build",
-    "dev": "astro dev --port 3001",
+    "dev": "astro dev --port 3001 --force",
     "dev-test": "npm run dev",
     "preview": "astro preview --port 3001",
     "ssr-test": "npm run build && npm run preview",
@@ -13,8 +13,8 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/react": "^7.1.9",
-    "astro": "^7.3.5",
+    "@astrojs/react": "^7.1.10",
+    "astro": "^7.5.1",
     "react": "catalog:",
     "react-activity-calendar": "catalog:",
     "react-dom": "catalog:"

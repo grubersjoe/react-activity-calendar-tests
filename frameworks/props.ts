@@ -1,4 +1,4 @@
-import type { Props } from '../react-activity-calendar';
+import type { Props } from 'react-activity-calendar';
 
 export const calendarData = [
   {

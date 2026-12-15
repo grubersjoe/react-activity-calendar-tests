@@ -11,12 +11,12 @@
     "start": "next start -p 3002"
   },
   "dependencies": {
-    "next": "^16.4.6",
+    "next": "^16.5.1",
     "react": "catalog:",
     "react-activity-calendar": "catalog:",
     "react-dom": "catalog:"
   },
   "devDependencies": {
-    "@types/node": "^24.19.4"
+    "@types/node": "^24.19.5"
   }
 }
